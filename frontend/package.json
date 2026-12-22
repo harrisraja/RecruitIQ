@@ -1,0 +1,18 @@
+{
+  "name": "recruitiq",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173 --strictPort",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "vite": "5.4.21",
+    "tailwindcss": "3.4.19",
+    "postcss": "^8.4.0"
+  }
+}

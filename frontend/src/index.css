@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, sans-serif;
+  color: #252525;
+  background: #fafafa;
+}
+h1 { font-size: 28px; font-weight: bold; color: #204e79; }
+h2 { font-size: 21px; margin: 22px 0 10px; font-weight: bold; }
+nav { margin: 12px 0; border-bottom: 1px solid #bbb; padding-bottom: 12px; }
+button {
+  padding: 6px 14px;
+  border: 1px solid #999;
+  border-radius: 3px;
+  background: white;
+  cursor: pointer;
+}
+.active, form button { background: #204e79; color: white; }
+button:hover { text-decoration: underline; }
+button:disabled { opacity: .65; cursor: wait; }
+form { max-width: 520px; }
+label { display: block; margin-bottom: 14px; }
+input:not([type=checkbox]), select, textarea {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 6px;
+  border: 1px solid #999;
+  background: white;
+}
+input::file-selector-button { background: #eee; padding: 4px 8px; }
+table { width: 100%; background: white; }
+td, th { padding: 8px; text-align: left; border: 1px solid #ccc; }
+th { background: #eee; }
+article { border-bottom: 1px solid #ccc; padding: 10px 0; }
+p { margin: 8px 0; }
+article, p { overflow-wrap: anywhere; }
+[role=alert] { color: #a00; }

@@ -1,0 +1,10 @@
+backend/.env
+backend/uploads/
+backend/*.db*
+.venv/
+__pycache__/
+node_modules/
+dist/
+
+preview/
+/RecruitIQ.docx
